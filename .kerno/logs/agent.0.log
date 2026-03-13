@@ -1,0 +1,35 @@
+2026-03-13 00:03:09.129 [INFO] index - Scanning files
+2026-03-13 00:03:12.419 [CHECKMARK] index - Files scanned
+2026-03-13 00:03:12.457 [INFO] index - Indexing your project
+2026-03-13 00:03:13.926 [CHECKMARK] index - Project indexed
+2026-03-13 00:03:13.934 [INFO] index - Analyzing imports
+2026-03-13 00:03:17.060 [CHECKMARK] index - Files scanned
+2026-03-13 00:03:17.159 [CHECKMARK] index - Files scanned
+2026-03-13 00:03:17.222 [CHECKMARK] index - Files scanned
+2026-03-13 00:03:18.975 [CHECKMARK] index - Imports analyzed
+2026-03-13 00:03:18.983 [INFO] index - Detecting endpoints
+2026-03-13 00:03:33.452 [CHECKMARK] index - Endpoints detected
+2026-03-13 00:03:33.499 [CHECKMARK] index - Project indexed
+2026-03-13 00:03:33.520 [CHECKMARK] index - Imports analyzed
+2026-03-13 00:03:33.584 [INFO] index - Analyzing external services
+2026-03-13 00:03:33.610 [INFO] index - Analyzing security
+2026-03-13 00:03:33.644 [INFO] index - Analyzing build configuration
+2026-03-13 00:03:33.710 [CHECKMARK] index - Project indexed
+2026-03-13 00:03:33.736 [CHECKMARK] index - Imports analyzed
+2026-03-13 00:03:45.536 [CHECKMARK] index - External services analyzed
+2026-03-13 00:03:46.694 [CHECKMARK] index - Security analyzed
+2026-03-13 00:03:48.411 [CHECKMARK] index - Build configuration analyzed
+2026-03-13 00:03:48.419 [INFO] composeAgent - Generating Dockerfile
+2026-03-13 00:06:01.681 [CHECKMARK] composeAgent - Dockerfile generated
+2026-03-13 00:06:01.691 [INFO] composeAgent - Gathering context
+2026-03-13 00:06:01.720 [CHECKMARK] index - Build configuration analyzed
+2026-03-13 00:06:16.591 [CHECKMARK] composeAgent - Context gathered
+2026-03-13 00:06:16.600 [INFO] composeAgent - Generating docker-compose.yaml
+2026-03-13 00:06:16.635 [CHECKMARK] index - External services analyzed
+2026-03-13 00:06:16.639 [CHECKMARK] index - Security analyzed
+2026-03-13 00:08:12.808 [CHECKMARK] composeAgent - docker-compose.yaml generated
+2026-03-13 00:08:12.872 [CHECKMARK] composeAgent - Dockerfile generated
+2026-03-13 00:08:12.872 [CHECKMARK] index - Project indexed
+2026-03-13 00:08:12.950 [CHECKMARK] composeAgent - Context gathered
+2026-03-13 00:08:12.963 [CHECKMARK] index - Imports analyzed
+2026-03-13 00:08:13.036 [CHECKMARK] composeAgent - docker-compose.yaml generated
